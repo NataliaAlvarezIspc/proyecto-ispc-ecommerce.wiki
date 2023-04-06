@@ -7,6 +7,6 @@
 
 * Roberto Carlos Alfonso (Scrum Master)
 * María Celeste Ahumada
-* Natalia Beatriz Álvarez
+* Natalia Beatriz Alvarez
 * Claudia Bottero
 * Brian Alexis Almada
