@@ -1,9 +1,9 @@
-Proyecto-ispc-ecommerce
+## Proyecto-ispc-ecommerce
 
 
 
 
-Participantes
+### Participantes
 
 * Roberto Carlos Alfonso (Scrum Master)
 * María Celeste Ahumada
