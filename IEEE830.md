@@ -24,3 +24,11 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 * No  se permitirá al usuario cliente ...............................
 * No soportará precio de compra por debajo del establecido en el sitio.
 * No permitirá que los usuarios borren sus cuentas.
+
+## Personal involucrado
+
+
+| Nombre | Rol | Responsabilidad | Información de contacto 
+| ----- | ----- | ----- | ----- | 
+| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
+
