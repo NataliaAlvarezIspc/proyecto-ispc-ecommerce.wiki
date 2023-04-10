@@ -5,10 +5,10 @@ Proyecto: sitio de e-commerce para Heladería
 
 ***
 
-## Introducción
+# Introducción
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio e-commerce. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
-## Propósito
+> ## Propósito
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (dueño, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki)) coordinar .....................................
 
 ## Alcance
