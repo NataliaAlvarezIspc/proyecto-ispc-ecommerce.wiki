@@ -32,7 +32,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Nombre | Rol | Responsabilidad | Información de contacto 
 | ----- | ----- | ----- | ----- | 
 | Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
-| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
+| Roberto Alfonso | Desarrollador | Desarrollo y Testing | rpgrca@gmail.com |
 | Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
 | Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
 | Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
