@@ -86,3 +86,15 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 * El sistema deberá tener un diseño e implementación sencillos, independiente de la plataforma o del lenguaje de programación.
 * No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
 
+***
+
+## 3. Requisitos específicos
+
+> ## 3.1 Product Backlog
+
+* [#US01](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/14): Como usuario cliente nuevo cuando quiero usar el sitio entonces tengo que registrarme.
+* [#US02](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/16): Como usuario cliente existente cuando quiero usar el sitio entonces tengo que loguearme con usuario y contraseña.
+
+
+
+
