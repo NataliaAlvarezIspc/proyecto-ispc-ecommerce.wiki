@@ -70,29 +70,17 @@ Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y
 El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de pujadores, posibilidad de crear nuevos pujadores, dar de alta consignatarios, coordinar subastas y aceptar la puja ganadora.
 
 > ## Características de los usuarios
-| **Tipo de usuario** | Martillero
-|-
-! Formación
-| Manejo de herramientas informáticas
-|-
-! Actividades
-| Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc.
-|}
 
-{|
-! Tipo de usuario
-| Pujador
-|-
-! Formación
-| Manejo de entornos web
-|-
-! Actividades
-| Revisar el catálogo, seleccionar lotes como favoritos, pujar por lotes, revisar compras, etc.
-|}
+| Tipo de usuario | Formación | Actividades |
+| --------------- | --------- | -------------------------------------------------------------------------------------------|
+| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc. |
+| Cliente | Manejo de entornos web | Revisar el catálogo, seleccionar productos, comprar productos, revisar compras, etc. |
 
-{|
-! Tipo de usuario
-| Consignatario
-|-
-! Formación
-| Manejo de entornos web
+> ## Restricciones
+
+* Interfaz para ser usada con internet.
+* Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, Django y Angular.
+* El sistema se diseñará según un modelo cliente/servidor.
+* El sistema deberá tener un diseño e implementación sencillos, independiente de la plataforma o del lenguaje de programación.
+* No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
+
