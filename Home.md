@@ -10,3 +10,4 @@
 * Natalia Beatriz Alvarez
 * Claudia Bottero
 * Brian Alexis Almada
+* Tamara Arias
