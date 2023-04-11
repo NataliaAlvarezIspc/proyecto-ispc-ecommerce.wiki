@@ -62,3 +62,37 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 > ## Resumen
 Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en  excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
+***
+
+# Descripción General
+
+> ## Perspectiva del producto 
+El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de pujadores, posibilidad de crear nuevos pujadores, dar de alta consignatarios, coordinar subastas y aceptar la puja ganadora.
+
+> ## Características de los usuarios
+| **Tipo de usuario** | Martillero
+|-
+! Formación
+| Manejo de herramientas informáticas
+|-
+! Actividades
+| Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc.
+|}
+
+{|
+! Tipo de usuario
+| Pujador
+|-
+! Formación
+| Manejo de entornos web
+|-
+! Actividades
+| Revisar el catálogo, seleccionar lotes como favoritos, pujar por lotes, revisar compras, etc.
+|}
+
+{|
+! Tipo de usuario
+| Consignatario
+|-
+! Formación
+| Manejo de entornos web
