@@ -88,7 +88,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 ***
 
-## 3. Requisitos específicos
+# 3. Requisitos específicos
 
 > ## 3.1 Product Backlog
 
