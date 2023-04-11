@@ -11,3 +11,4 @@
 * Claudia Bottero
 * Brian Alexis Almada
 * Tamara Arias
+* Braian Axel Troncoso
