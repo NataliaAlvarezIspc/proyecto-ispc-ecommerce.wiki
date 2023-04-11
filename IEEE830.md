@@ -35,10 +35,10 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Roberto Alfonso | Desarrollador | Desarrollo y Testing | rpgrca@gmail.com |
 |,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
 |,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
-| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
-| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
-| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
-| Natalia Alvarez | Desarrolladora / Scrum Master | Desarrollo / Coordinación | natalia.humanista@gmail.com |
+|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
+|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
+|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
+|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
 
 
 > ## Definiciones, acrónimos y abreviaturas
