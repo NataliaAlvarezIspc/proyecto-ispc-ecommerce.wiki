@@ -94,7 +94,10 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 * [#US01](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/14): Como usuario cliente nuevo cuando quiero usar el sitio entonces tengo que registrarme.
 * [#US02](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/16): Como usuario cliente existente cuando quiero usar el sitio entonces tengo que loguearme con usuario y contraseña.
+* [#US03](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/18): Como usuario administrador del sitio cuando quiero crear nuevos tipos de producto entonces utilizo la página de tipos de producto.
+* [#US04](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/20): Como usuario administrador cuando quiero crear un nuevo producto entonces voy a la página de ABM de productos
 
+> ## 3.2 Sprints
 
 
 
