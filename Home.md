@@ -5,9 +5,9 @@
 
 ### Participantes
 
-* Roberto Carlos Alfonso (Scrum Master)
+* Natalia Beatriz Alvarez (Scrum Master)
+* Roberto Carlos Alfonso
 * María Celeste Ahumada
-* Natalia Beatriz Alvarez
 * Claudia Bottero
 * Brian Alexis Almada
 * Tamara Arias
