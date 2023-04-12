@@ -11,12 +11,12 @@ Proyecto: sitio de e-commerce para Heladería
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio e-commerce. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
 > ## 1.1 Propósito
-El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (dueño, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) coordinar .....................................
+El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) coordinar .....................................
 
 > ## 1.2 Alcance
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
-El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema también permitirá al usuario dueño crear combos y ofertas especiales. 
+El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema también permitirá al usuario administrador crear combos y ofertas especiales. 
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
@@ -50,9 +50,9 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | RNF | Requerimiento No Funcional |
 | Administrador | Persona que utilizará el sistema para gestionar altas y bajas de productos, ofertas y combos |
 | Cliente | Persona que utilizará el sistemas para realizar compras |
-| ...... | .................................... |
-| ..... | ........................................ |
-| Oferta | .................................. |
+| Combo | Oferta combinada comprando dos o mas artículos |
+| Artículos | Productos que se venden |
+| Oferta | Artículos puestos a un precio menor por determinado tiempo |
 
 > ## 1.6 Referencias
 
@@ -68,7 +68,7 @@ Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y
 # 2. Descripción General
 
 > ## 2.1 Perspectiva del producto 
-El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de pujadores, posibilidad de crear nuevos pujadores, dar de alta consignatarios, coordinar subastas y aceptar la puja ganadora.
+El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de clientes, posibilidad de crear nuevos clientes, dar de alta productos, realizar compras.
 
 > ## 2.2 Características de los usuarios
 
