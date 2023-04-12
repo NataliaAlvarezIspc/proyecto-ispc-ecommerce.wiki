@@ -12,3 +12,4 @@
 * Brian Alexis Almada
 * Tamara Arias
 * Braian Axel Troncoso
+* Karina Alejandra Acevedo
