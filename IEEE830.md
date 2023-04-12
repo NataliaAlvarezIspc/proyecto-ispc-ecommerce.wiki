@@ -36,7 +36,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Roberto Alfonso | Desarrollador | Desarrollo y Testing | rpgrca@gmail.com |
 | Braian Axel Troncoso | Desarrollador | Desarrollo y Testing| troncosobraianaxel@gmail.com |
 | Brian Almada | Desarrollador | Desarrollo | brianalexisalmada84@gmail.com |
-|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
+| Claudia Bottero | Desarrolladora | Desarrollo | clotibottero@yahoo.com.ar |
 |,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
 |,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
 |,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
