@@ -39,8 +39,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Claudia Bottero | Desarrolladora | Desarrollo | clotibottero@yahoo.com.ar |
 | Ahumada María Celeste | Desarrollador | Desarrollo| ahumadamariaceleste@gmail.com |
 | Karina Alejandra Acevedo | Desarrolladora  | Desarrollo | acevedokarinaalejandra@gmail.com |
-|,,,,,,,,,,,,,,,,, | ................... | .............| ...................... |
-
+| Tamara Arias| Desarrolladora | Desarrollo| tamsarias@gmail.com |
 
 > ## 1.5 Definiciones, acrónimos y abreviaturas
 
