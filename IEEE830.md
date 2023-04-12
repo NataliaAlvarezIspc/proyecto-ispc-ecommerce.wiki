@@ -95,19 +95,38 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 * [#US02](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/16): Como usuario cliente existente cuando quiero usar el sitio entonces tengo que loguearme con usuario y contraseña.
 * [#US03](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/18): Como usuario administrador del sitio cuando quiero crear nuevos tipos de producto entonces utilizo la página de tipos de producto.
 * [#US04](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/20): Como usuario administrador cuando quiero crear un nuevo producto entonces voy a la página de ABM de productos.
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
-* [#US05]
+* [#US05] ()
+* [#US06] ()
+* [#US07] ()
+* [#US08] ()
+* [#US09] ()
+* [#US10] ()
+* [#US11] ()
+* [#US12] ()
+* [#US13] ()
+* [#US14] ()
+* [#US15] ()
+* [#US16] ()
+* [#US17] ()
+* [#US18] ()
+* [#US19] ()
+* [#US20] ()
 
 > ## 3.2 Sprints
 
+| Nro de sprint     | 0                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------|
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20 |
+| Responsabilidades |                                                                                                         |
+| Calendario        | INICIO: 17/04/2023 - CIERRE: 21/04 /2023                                                                |
+| Inconvenientes:                                                                                                             |
+
+
+| Nro de sprint     | 1                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------|
+| Sprint Backlog    |  |
+| Responsabilidades |                                                                                                         |
+| Calendario        | INICIO: 01/05/2023 - CIERRE: 05/05/2023                                                                 |
+| Inconvenientes:    
 
 
