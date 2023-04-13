@@ -11,7 +11,7 @@ Proyecto: sitio de e-commerce para Heladería
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio e-commerce. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
 > ## 1.1 Propósito
-El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) coordinar .....................................
+El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) navegar por un catálogo y realizar pedidos.
 
 > ## 1.2 Alcance
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
@@ -21,9 +21,8 @@ El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema t
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
 > ## 1.3 Limitaciones
-* El programa no permitirá a los usuarios ....................
-* Tampoco permitirá a los usuarios comunicarse entre ellos, se podrán únicamente comunicar con el usuario dueño a través del formulario de contacto.
-* No  se permitirá al usuario cliente ...............................
+* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas o combos
+* Tampoco permitirá a los usuarios clientes comunicarse entre ellos, se podrán únicamente comunicar con el usuario dueño a través del formulario de contacto.
 * No soportará precio de compra por debajo del establecido en el sitio.
 * No permitirá que los usuarios borren sus cuentas.
 
@@ -80,7 +79,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 > ## 2.3 Restricciones
 
 * Interfaz para ser usada con internet.
-* Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, Django y Angular.
+* Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, TypeScript, Django y Angular.
 * El sistema se diseñará según un modelo cliente/servidor.
 * El sistema deberá tener un diseño e implementación sencillos, independiente de la plataforma o del lenguaje de programación.
 * No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
