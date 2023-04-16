@@ -64,7 +64,7 @@ Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y
 
 # 2. Descripción General
 
-> ## 2.1 Perspectiva del producto 
+## 2.1 Perspectiva del producto 
 El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de clientes, posibilidad de crear nuevos clientes, dar de alta productos, realizar compras.
 
 ## 2.2 Características de los usuarios
@@ -74,7 +74,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de productos. |
 | Cliente | Manejo de entornos web | Revisar el catálogo, seleccionar productos, comprar productos, revisar compras, etc. |
 
-> ## 2.3 Restricciones
+## 2.3 Restricciones
 
 * Interfaz para ser usada con internet.
 * Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, TypeScript, Django y Angular.
@@ -86,7 +86,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 # 3. Requisitos específicos
 
-> ## 3.1 Product Backlog
+## 3.1 Product Backlog
 
 * [#US01](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/14): Como usuario cliente nuevo cuando quiero usar el sitio entonces tengo que registrarme.
 * [#US02](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/16): Como usuario cliente existente cuando quiero usar el sitio entonces tengo que loguearme con usuario y contraseña.
