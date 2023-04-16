@@ -22,6 +22,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 
 ## 1.3 Limitaciones
 * El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas
+* El usuario cliente solo se podrá contactar con el administrados a través del formulario de contacto
 * El programa no permitirá al administrador crear combos
 * No soportará precio de compra por debajo del establecido en el sitio
 * No permitirá que los usuarios borren sus cuentas
