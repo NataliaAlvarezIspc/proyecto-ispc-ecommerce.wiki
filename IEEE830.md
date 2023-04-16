@@ -10,24 +10,23 @@ Proyecto: sitio de e-commerce para Heladería
 # 1. Introducción
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio e-commerce. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
-> ## 1.1 Propósito
+## 1.1 Propósito
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) navegar por un catálogo y realizar pedidos.
 
-> ## 1.2 Alcance
+## 1.2 Alcance
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
-El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema también permitirá al usuario administrador crear combos y ofertas especiales. 
+El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema también permitirá al usuario administrador crear ofertas especiales. 
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
-> ## 1.3 Limitaciones
-* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas o combos
-* Tampoco permitirá a los usuarios clientes comunicarse entre ellos, se podrán únicamente comunicar con el usuario dueño a través del formulario de contacto.
-* No soportará precio de compra por debajo del establecido en el sitio.
-* No permitirá que los usuarios borren sus cuentas.
+## 1.3 Limitaciones
+* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas
+* El programa no permitirá al administrador crear combos
+* No soportará precio de compra por debajo del establecido en el sitio
+* No permitirá que los usuarios borren sus cuentas
 
-> ## 1.4 Personal involucrado
-
+## 1.4 Personal involucrado
 
 | Nombre | Rol | Responsabilidad | Información de contacto 
 | ----- | ----- | ----- | ----- | 
@@ -40,7 +39,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Karina Alejandra Acevedo | Desarrolladora  | Desarrollo | acevedokarinaalejandra@gmail.com |
 | Tamara Arias| Desarrolladora | Desarrollo| tamsarias@gmail.com |
 
-> ## 1.5 Definiciones, acrónimos y abreviaturas
+## 1.5 Definiciones, acrónimos y abreviaturas
 
 | Nombre | Descripción |
 | ----- | ----- |
@@ -49,17 +48,16 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | RNF | Requerimiento No Funcional |
 | Administrador | Persona que utilizará el sistema para gestionar altas y bajas de productos, ofertas y combos |
 | Cliente | Persona que utilizará el sistemas para realizar compras |
-| Combo | Oferta combinada comprando dos o mas artículos |
 | Artículos | Productos que se venden |
 | Oferta | Artículos puestos a un precio menor por determinado tiempo |
 
-> ## 1.6 Referencias
+## 1.6 Referencias
 
 | Título del Documento | Referencia |
 | ----- | ----- |
 | Standard IEEE 830 - 1998 | IEEE |
 
-> ## 1.7 Resumen
+## 1.7 Resumen
 Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en  excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
 ***
@@ -69,11 +67,11 @@ Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y
 > ## 2.1 Perspectiva del producto 
 El sistema será un producto diseñado para trabajar en entornos web. Contendrá autenticación de clientes, posibilidad de crear nuevos clientes, dar de alta productos, realizar compras.
 
-> ## 2.2 Características de los usuarios
+## 2.2 Características de los usuarios
 
 | Tipo de usuario | Formación | Actividades |
 | --------------- | --------- | -------------------------------------------------------------------------------------------|
-| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta y baja de lotes, alta y baja de consignatarios, creación de subastas, etc. |
+| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de productos. |
 | Cliente | Manejo de entornos web | Revisar el catálogo, seleccionar productos, comprar productos, revisar compras, etc. |
 
 > ## 2.3 Restricciones
