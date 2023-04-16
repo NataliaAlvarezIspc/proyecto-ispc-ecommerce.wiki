@@ -93,24 +93,24 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 * [#US02](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/16): Como usuario cliente existente cuando quiero usar el sitio entonces tengo que loguearme con usuario y contraseña.
 * [#US03](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/18): Como usuario administrador del sitio cuando quiero crear nuevos tipos de producto entonces utilizo la página de tipos de producto.
 * [#US04](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/20): Como usuario administrador cuando quiero crear un nuevo producto entonces voy a la página de ABM de productos.
-* [#US05]() Como usuario cliente, si olvido mi contraseña quiero poder recuperarla
-* [#US06] Como usuario cliente quiero tener la posibilidad de modificar datos de registración. 
-* [#US07] Como usuario cliente quiero tener acceso al catálogo. 
-* [#US08] Como usuario cliente, una vez en el catálogo quiero poder seleccionar entre el listado de productos a comprar. 
-* [#US09] Como usuario cliente quiero poder elegir la cantidad de artículos que voy a comprar.
-* [#US10] Como usuario cliente, cuando quiero buscar un producto específico puedo utilizar "la lupita" de la barra de navegación para encontrarlo fácilmente.
-* [#US11] Como usuario cliente, cuando quiero ver la información detallada de un producto puedo hacer clic en su imagen o nombre para acceder a su página individual.
-* [#US12] Como usuario cliente, cuando quiero ver los productos que tengo en mi carrito puedo hacer click en el ícono del carrito en la esquina superior derecha de la pantalla.
-* [#US13] Como usuario cliente, al finalizar compra, deseo ver la vista previa del carrito. 
-* [#US14]  Como usuario cliente deseo poder modificar o eliminar los productos del carrito antes de finalizar la compra. 
-* [#US15] Como usuario cliente, cuando quiero realizar el pago de mi carrito de compras puedo hacer clic en el botón "Pagar" para ingresar mis datos de pago y completar la transacción.
-* [#US16] Como usuario cliente deseo poder seleccionar la forma de pago. 
-* [#US17] Como usuario cliente  quiero poder seleccionar entre retirar mi pedio en la tienda o solicitar delivery.
+* [#US05](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/27) Como usuario cliente, si olvido mi contraseña quiero poder recuperarla
+* [#US06](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/28) Como usuario cliente quiero tener la posibilidad de modificar datos de registración. 
+* [#US07](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/29) Como usuario cliente quiero tener acceso al catálogo. 
+* [#US08](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/34) Como usuario cliente, una vez en el catálogo quiero poder seleccionar entre el listado de productos a comprar. 
+* [#US09](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/35) Como usuario cliente quiero poder elegir la cantidad de artículos que voy a comprar.
+* [#US10](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/38) Como usuario cliente, cuando quiero buscar un producto específico puedo utilizar "la lupita" de la barra de navegación para encontrarlo fácilmente.
+* [#US11](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/39) Como usuario cliente, cuando quiero ver la información detallada de un producto puedo hacer clic en su imagen o nombre para acceder a su página individual.
+* [#US12](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/40) Como usuario cliente, cuando quiero ver los productos que tengo en mi carrito puedo hacer click en el ícono del carrito en la esquina superior derecha de la pantalla.
+* [#US13](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/41) Como usuario cliente, al finalizar compra, deseo ver la vista previa del carrito. 
+* [#US14](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/42) Como usuario cliente deseo poder modificar o eliminar los productos del carrito antes de finalizar la compra. 
+* [#US15](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/43) Como usuario cliente, cuando quiero realizar el pago de mi carrito de compras puedo hacer clic en el botón "Pagar" para ingresar mis datos de pago y completar la transacción.
+* [#US16](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/44) Como usuario cliente deseo poder seleccionar la forma de pago. 
+* [#US17](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/46) Como usuario cliente  quiero poder seleccionar entre retirar mi pedio en la tienda o solicitar delivery.
 
-* [#US18] Como usuario cliente, una vez que finalice todos los pasos de la compra, quiero ver una notificación confirmando que la misma fue exitosa.
-* [#US19] Como usuario cliente si quiero tomar contacto con el adminstrador debo completar el formulario de contacto
-* [#US20] Como usuario administrador deseo tener acceso al listado de ventas.
-* [#US21] Como usuario administrador quiero poder acceder al stock de productos.
+* [#US18](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/70) Como usuario cliente, una vez que finalice todos los pasos de la compra, quiero ver una notificación confirmando que la misma fue exitosa.
+* [#US19](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/62) Como usuario cliente si quiero tomar contacto con el adminstrador debo completar el formulario de contacto
+* [#US20](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/71) Como usuario administrador deseo tener acceso al listado de ventas.
+* [#US21](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/issues/72) Como usuario administrador quiero poder acceder al stock de productos.
 
 
 
