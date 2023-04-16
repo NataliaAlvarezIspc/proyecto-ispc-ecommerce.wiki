@@ -1,4 +1,4 @@
-## Especificación de requisitos de software
+# Especificación de requisitos de software
 Proyecto: sitio de e-commerce para Heladería
 
 -2023-
@@ -108,8 +108,11 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 * [#US17] Como usuario cliente  quiero poder seleccionar entre retirar mi pedio en la tienda o solicitar delivery.
 
 * [#US18] Como usuario cliente, una vez que finalice todos los pasos de la compra, quiero ver una notificación confirmando que la misma fue exitosa.
-* [#US19] Como usuario administrador deseo tener acceso al listado de ventas.
-* [#US20] Como usuario administrador quiero poder acceder al stock de productos.
+* [#US19] Como usuario cliente si quiero tomar contacto con el adminstrador debo completar el formulario de contacto
+* [#US20] Como usuario administrador deseo tener acceso al listado de ventas.
+* [#US21] Como usuario administrador quiero poder acceder al stock de productos.
+
+
 
 > ## 3.2 Sprints
 
