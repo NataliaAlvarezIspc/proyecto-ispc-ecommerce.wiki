@@ -50,6 +50,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Cliente | Persona que utilizará el sistemas para realizar compras |
 | Artículos | Productos que se venden |
 | Oferta | Artículos puestos a un precio menor por determinado tiempo |
+|Venta| Transacción por la cual el cliente paga |
 
 ## 1.6 Referencias
 
