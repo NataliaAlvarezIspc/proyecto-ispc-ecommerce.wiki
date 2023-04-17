@@ -1,3 +1,7 @@
+
+***
+
+
 # Especificación de requisitos de software
 Proyecto: sitio de e-commerce para Heladería
 
@@ -119,7 +123,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20 |
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
 | Responsabilidades |                                                                                                         |
 | Calendario        | CIERRE: 21/04 /2023                                                                |
 | Inconvenientes:                                                                                                             |
@@ -133,3 +137,6 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Inconvenientes:    
 
 
+***
+
+#### Observaciones:
