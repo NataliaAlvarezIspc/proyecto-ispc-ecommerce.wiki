@@ -1,0 +1,35 @@
+== Análisis ==
+
+=== Descripción del sistema ===
+De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá al usuario administrador tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario cliente, ver navegar por un catálogo, realizar pedidos y abonar lo solicitado.
+
+
+=== Límites del sistema ===
+* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas
+* El usuario cliente solo se podrá contactar con el administrados a través del formulario de contacto
+* El programa no permitirá al administrador crear combos
+* No soportará precio de compra por debajo del establecido en el sitio
+* No permitirá que los usuarios borren sus cuentas
+
+== Definición del modelo del sistema ==
+
+* Usuario: Existen 2 tipos de usuarios en el sistema, a saber:
+** ''Administrador'' (único en el sistema y que tiene jerarquía de administrador, creado al momento de instalar el sistema)
+** ''Cliente'' (cuyas cuentas son creadas por los clientes mediante la página de registración).
+
+* Artículo: Un artículo representa un objeto presentado por el Administrador, ingresado al sistema para su venta.
+
+* Oferta: Artículos puestos a un precio menor por determinado tiempo.
+
+* Venta: Transacción por la cual el cliente, luego de elegir el artículo, confirma el pedido y realiza el pago.
+
+
+== Secciones ==
+* [[Diagrama de colaboración entre clases]]
+* [[Diagrama de clases]]
+* [[Diagrama relacional]]
+* [[Diagrama entidad-relación]]
+* [[Diagrama de casos de uso]]
+* [[Vista del sistema]]
+* [[Controladores del sistema]]
+* [[Estructura MVC]]
