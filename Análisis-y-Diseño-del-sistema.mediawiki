@@ -25,6 +25,7 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 
 
 == Secciones ==
+* [[Mapa del sitio]]
 * [[Diagrama de colaboración entre clases]]
 * [[Diagrama de clases]]
 * [[Diagrama relacional]]
