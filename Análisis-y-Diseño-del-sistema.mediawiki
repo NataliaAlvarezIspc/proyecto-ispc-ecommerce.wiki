@@ -1,7 +1,7 @@
 == Análisis ==
 
 === Descripción del sistema ===
-De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá al usuario administrador tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario cliente, ver navegar por un catálogo, realizar pedidos y abonar lo solicitado.
+De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá al usuario administrador tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario cliente, navegar por un catálogo, realizar pedidos y abonar lo solicitado.
 
 
 === Límites del sistema ===
