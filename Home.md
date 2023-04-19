@@ -13,3 +13,6 @@
 * Tamara Arias
 * Braian Axel Troncoso
 * Karina Alejandra Acevedo
+
+
+[Notas aclaratorias](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/Notas-aclaratorias)
