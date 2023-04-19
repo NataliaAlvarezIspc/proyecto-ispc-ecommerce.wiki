@@ -8,6 +8,7 @@ De acuerdo a la Especificación de Requisitos del Sistema, el sistema permitirá
 * El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas
 * El programa no permitirá al administrador crear combos
 * No permitirá que los usuarios borren sus cuentas
+* Los artículos son productos sellados, no es posible mezclar sabores, agregar o quitarlos de un artículo.
 
 == Definición del modelo del sistema ==
 
