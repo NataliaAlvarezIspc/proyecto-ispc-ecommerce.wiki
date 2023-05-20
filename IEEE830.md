@@ -124,18 +124,24 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
-| Responsabilidades |                                                                                                         |
-| Calendario        | CIERRE: 21/04 /2023                                                                |
-| Inconvenientes:                                                                                                             |
+| Responsabilidades | Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas. Realizar la maquetación del  sitio                                     |
+| Calendario        | CIERRE: 21/04 /2023                                                                                     |
+|Inconvenientes:    |Varios integrantes del grupo no estuvieron presentes durante la mayor parte del sprint, por lo que no se le pudieron asignar tareas ni pudieron tomarlas|
 
 
 | Nro de sprint     | 1                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
-| Responsabilidades |                                                                                                         |
+| Responsabilidades | Crear SPA con módulos, componentes y sistema de ruteo en Angular - Navegabilidad - Script de base de datos 
 | Calendario        | CIERRE: 05/05/2023                                                                 |
-| Inconvenientes:    
+| Inconvenientes:   | Integrantes ausentes - 2 integrantes abandonaron la carrera                                             |
 
+| Nro de sprint     | 2                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------|
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
+| Responsabilidades | Data Biding, Observables, APi. Backend en Django                                                 |
+| Calendario        | CIERRE: 21/05/2023                                                                 |
+| Inconvenientes:   | Integrantes ausentes. Material de estudio habilitado a destiempo                                 |
 
 ***
 
