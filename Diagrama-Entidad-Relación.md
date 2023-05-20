@@ -1,4 +1,4 @@
 ### Diagrama Entidad-Relación
 
 
-![image](https://user-images.githubusercontent.com/106571110/232595836-2f82fc7f-e0df-4ab3-85f9-299cd66fc5dc.png)
+![image](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/assets/106571110/55e5a8ff-fc2d-45ca-917f-30c200472bb7)
