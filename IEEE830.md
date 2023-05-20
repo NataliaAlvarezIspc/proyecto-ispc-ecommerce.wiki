@@ -20,7 +20,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
 ## 1.2 Alcance
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
-El sistema  permitirá al usuario administrador crear ofertas especiales. 
+El sistema  permitirá al usuario administrador crear ofertas especiales, así como realizar altas, bajas y modificaciones en la base de datos. El sistema, también, permitirá al usuario cliente hacer modificaciones en cuanto a su dirección y su contraseña cargadas al momento de la registración.
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
