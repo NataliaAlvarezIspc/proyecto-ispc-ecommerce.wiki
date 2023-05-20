@@ -20,7 +20,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
 ## 1.2 Alcance
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
 
-El sistema permitirá al usuario cliente darse de alta en el sitio. El sistema también permitirá al usuario administrador crear ofertas especiales. 
+El sistema  permitirá al usuario administrador crear ofertas especiales. 
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
@@ -51,7 +51,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | ERS | Especificación de Requisitos de Software |
 | RF | Requerimiento Funcional |
 | RNF | Requerimiento No Funcional |
-| Administrador | Persona que utilizará el sistema para gestionar altas y bajas de productos, ofertas y combos |
+| Administrador | Persona que utilizará el sistema para gestionar altas y bajas de productos y de ofertas |
 | Cliente | Persona que utilizará el sistemas para realizar compras |
 | Artículos | Productos que se venden |
 | Oferta | Artículos puestos a un precio menor por determinado tiempo |
