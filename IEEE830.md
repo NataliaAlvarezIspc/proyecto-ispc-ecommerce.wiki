@@ -138,10 +138,17 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 | Nro de sprint     | 2                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
-| Responsabilidades | Data Biding, Observables, APi. Backend en Django                                                 |
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 // #TK86 a #TK115 |
+| Responsabilidades | Data Biding. Observables, APi. Backend en Django                                                 |
 | Calendario        | CIERRE: 21/05/2023                                                                 |
 | Inconvenientes:   | Integrantes ausentes. Material de estudio habilitado a destiempo                                 |
+
+| Nro de sprint     | 3                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------|
+| Sprint Backlog    | #US01 a #US21 // #TK116 a #TK160 / #TK163 / #TK167 a #TK170 |
+| Responsabilidades | Formularios Reactivos. Conexión con el backend para el registro, inicio de sesión, productos y detalle de productos. Rutas protegidas según usuario. Definición de API Rest y endpoints para Login, Registro, ABM productos.                             |
+| Calendario        | CIERRE: 04/06/2023                                                                 |
+| Inconvenientes:   | Integrantes ausentes. Material de estudio escaso y habilitado a destiempo                                 |
 
 ***
 
