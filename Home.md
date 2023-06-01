@@ -17,3 +17,5 @@ EnBalde - Heladería
 
 
 [Notas aclaratorias](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/Notas-aclaratorias)
+
+[Novedades del grupo](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/Novedades-del-grupo)
