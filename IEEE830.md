@@ -18,18 +18,20 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web e-commerce que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) navegar por un catálogo y realizar pedidos.
 
 ## 1.2 Alcance
-Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así información técnica sobre el proceso de desarrollo en sí.
+Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así también información técnica sobre el proceso de desarrollo en sí.
 
-El sistema  permitirá al usuario administrador crear ofertas especiales, así como realizar altas, bajas y modificaciones en la base de datos. El sistema, también, permitirá al usuario cliente hacer modificaciones en cuanto a su dirección y su contraseña cargadas al momento de la registración.
+El sistema  permitirá al usuario administrador crear ofertas especiales, así como realizar altas, bajas y modificaciones en la base de datos. También permitirá que el administrador obtenga el historial de ventas. 
+
+El sistema, también, permitirá al usuario cliente hacer modificaciones en cuanto a su dirección, mail, teléfono y contraseña cargadas al momento de la registración. El usuario cliente podrá ver su historial de compras.
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
 ## 1.3 Limitaciones
-* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas
-* El usuario cliente solo se podrá contactar con el administrados a través del formulario de contacto
-* El programa no permitirá al administrador crear combos
-* No soportará precio de compra por debajo del establecido en el sitio
-* No permitirá que los usuarios borren sus cuentas
+* El programa no permitirá al usuario cliente hacer modificaciones sobre ofertas.
+* El usuario cliente solo se podrá contactar con el administrados a través del formulario de contacto.
+* El programa no permitirá al administrador crear combos.
+* No se soportará precio de compra por debajo del establecido en el sitio.
+* El programa no permitirá que los usuarios borren sus cuentas.
 
 ## 1.4 Personal involucrado
 
@@ -83,7 +85,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 ## 2.3 Restricciones
 
 * Interfaz para ser usada con internet.
-* Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, TypeScript, Django y Angular.
+* Lenguajes y tecnologías en uso: HTML, CSS, JavaScript, TypeScript, Python, Django y Angular.
 * El sistema se diseñará según un modelo cliente/servidor.
 * El sistema deberá tener un diseño e implementación sencillos, independiente de la plataforma o del lenguaje de programación.
 * No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
@@ -148,6 +150,13 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Sprint Backlog    | **#US01 a #US21** // #TK116 a #TK160 / #TK163 / #TK167 a #TK170 |
 | Responsabilidades | Formularios Reactivos. Conexión con el backend para el registro, inicio de sesión, productos y detalle de productos. Rutas protegidas según usuario. Definición de API Rest y endpoints para Login, Registro, ABM productos.                             |
 | Calendario        | CIERRE: 04/06/2023                                                                 |
+| Inconvenientes:   | Integrantes ausentes. Material de estudio escaso y habilitado a destiempo                                 |
+
+| Nro de sprint     | 4                                                                                                       |
+|-------------------|---------------------------------------------------------------------------------------------------------|
+| Sprint Backlog    | **#US01 a #US21** // #TK148 / #TK158 / #TK161 /#TK162 / #TK164 a #TK166 /  #TK171 a #TK206 |
+| Responsabilidades | Funcionalidades completas (front + back integrado)                             |
+| Calendario        | CIERRE: 18/06/2023                                                                 |
 | Inconvenientes:   | Integrantes ausentes. Material de estudio escaso y habilitado a destiempo                                 |
 
 ***
