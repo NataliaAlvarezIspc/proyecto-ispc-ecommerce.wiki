@@ -130,7 +130,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
 | Responsabilidades | Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas. Realizar la maquetación del  sitio                                     |
 | Calendario        | CIERRE: 21/04 /2023                                                                                     |
-|Inconvenientes:    |Varios integrantes del grupo no estuvieron presentes durante la mayor parte del sprint, por lo que no se le pudieron asignar tareas ni pudieron tomarlas|
+|Inconvenientes:    |Varios integrantes del grupo no estuvieron presentes durante la mayor parte del sprint, por lo que no se le pudieron asignar tareas ni pudieron tomarlas - Baja de un participante en medio del sprint.|
 
 
 | Nro de sprint     | 1                                                                                                       |
@@ -138,14 +138,14 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21 |
 | Responsabilidades | Crear SPA con módulos, componentes y sistema de ruteo en Angular - Navegabilidad - Script de base de datos 
 | Calendario        | CIERRE: 05/05/2023                                                                 |
-| Inconvenientes:   | Integrantes ausentes - 2 integrantes abandonaron la carrera                                             |
+| Inconvenientes:   | Integrantes ausentes - Un integrante abandonó el proyecto                                             |
 
 | Nro de sprint     | 2                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17, #US18, #US19, #US20, #US21** // #TK86 a #TK115 |
 | Responsabilidades | Data Biding, Observables, Servicios, API Rest de prueba, programación reactiva asincrónica. Backend en Django: base de datos usando clases, sistema de usuarios, ABM utilizando panel de control de Django.                                         |
 | Calendario        | CIERRE: 21/05/2023                                                                 |
-| Inconvenientes:   | Integrantes ausentes. Material de estudio habilitado a destiempo                                 |
+| Inconvenientes:   | Integrantes ausentes. Material de estudio habilitado a destiempo - Dos integrantes abandonaron el proyecto |
 
 | Nro de sprint     | 3                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
@@ -157,7 +157,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 | Nro de sprint     | 4                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | **#US01 a #US21** // #TK148 / #TK158 / #TK161 /#TK162 / #TK164 a #TK166 /  #TK171 a #TK214 |
-| Responsabilidades | Funcionalidades completas (front + back integrado)                             |
+| Responsabilidades | Funcionalidades completas (front + back integrado): Tablero de control para usuario-Simular pago con Api-Tablero de control para administrador-Actualizar IEEEE830/tablero Kanban/Wiki-Actualizar proyecto en GitHub-Demo final.                            |
 | Calendario        | CIERRE: 18/06/2023                                                                 |
 | Inconvenientes:   | Integrantes ausentes. Material de estudio escaso y habilitado a destiempo                                 |
 
