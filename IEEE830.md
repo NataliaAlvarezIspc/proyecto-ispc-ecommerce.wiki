@@ -15,10 +15,10 @@ Proyecto: sitio de e-commerce para Heladería
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de Información para la gestión de procesos y control de un sitio e-commerce. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
 
 ## 1.1 Propósito
-El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web e-commerce que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos para prepararlos y despacharlos. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) navegar por un catálogo y realizar pedidos.
+El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web e-commerce que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos, acceder al historial de ventas, dar de alta productos y poner en oferta ciertos productos por determinado tiempo. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido y elegir la forma de pago.
 
 ## 1.2 Alcance
-Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así también información técnica sobre el proceso de desarrollo en sí.
+Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el cliente como así también información técnica sobre el proceso de desarrollo en sí.
 
 El sistema  permitirá al usuario administrador crear ofertas especiales, así como realizar altas, bajas y modificaciones en la base de datos. También permitirá que el administrador obtenga el historial de ventas. 
 
@@ -32,6 +32,8 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 * El programa no permitirá al administrador crear combos.
 * No se soportará precio de compra por debajo del establecido en el sitio.
 * El programa no permitirá que los usuarios borren sus cuentas.
+* Los artículos son productos sellados, no es posible mezclar sabores, agregar o quitarlos de un artículo. 
+
 
 ## 1.4 Personal involucrado
 
