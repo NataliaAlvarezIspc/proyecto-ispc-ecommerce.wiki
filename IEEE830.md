@@ -156,7 +156,7 @@ El sistema será un producto diseñado para trabajar en entornos web. Contendrá
 
 | Nro de sprint     | 4                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | **#US01 a #US21** // #TK148 / #TK158 / #TK161 /#TK162 / #TK164 a #TK166 /  #TK171 a #TK206 |
+| Sprint Backlog    | **#US01 a #US21** // #TK148 / #TK158 / #TK161 /#TK162 / #TK164 a #TK166 /  #TK171 a #TK214 |
 | Responsabilidades | Funcionalidades completas (front + back integrado)                             |
 | Calendario        | CIERRE: 18/06/2023                                                                 |
 | Inconvenientes:   | Integrantes ausentes. Material de estudio escaso y habilitado a destiempo                                 |
