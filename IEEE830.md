@@ -3,7 +3,7 @@
 
 
 # Especificación de requisitos de software
-Proyecto: sitio de e-commerce para Heladería
+Proyecto: sitio de e-commerce para Heladería "EnBalde"
 
 -2023-
 
