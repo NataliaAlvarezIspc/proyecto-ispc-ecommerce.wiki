@@ -1,4 +1,44 @@
-## 06-05 - Review-Retrospective - Sprint 1 // Planning - Sprint 2 ##
+## 20/05 - Review-Retrospective - Sprint 2 // Planning - Sprint 3 ##
+
+**_Apuntes Sprint 2 Review:_**
+
+- Revisamos como quedó la página y la base de datos en Django.
+- Cumplimos con los objetivos solicitados para el sprint 2 en cuanto a la parte de backend.
+     
+     - [x]  Establecer el modelo de base de datos del primer sprint en Django usando clases.
+     - [x]  Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
+     - [x]  Crear un ABM (CRUD) de productos/servicios utilizando el panel de control de Django.
+ 
+- En cuanto al frontend:
+
+     - [x] Crear servicios que consuman un API Rest de prueba.
+     - [x] Para realizar las peticiones http, utilizar el servicio de HttpClient. 
+     - [x] Inyectar a los componentes los correspondientes servicios
+     - [x] Incluir enlace de datos (Data binding).
+     - [x] Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+
+Nos sigue faltando que todo el sitio sea responsive. También encontramos diferentes inconsistencias,  como diferencias en etilos de títulos, etiquetas que faltan, etc.
+
+
+_**Apuntes Sprint 2 Retrospective:**_
+
+Seguimos teniendo problemas en cuanto a la forma de trabajo. Inconvenientes que se creían solucionados, no lo fueron tanto. También continuamos teniendo dificultades en la comunicación.
+En cuanto a los tiempos para los encuentros, pudimos acomodarnos un poco mejor. Continuamos con la implementación de la daily en  la sección de discusiones.
+
+
+
+_**Apuntes Planning Meeting (Sprint 3):**_
+
+Revisamos los objetivos a cumplir para el próximo Sprint:
+
+_"Formularios reactivos. Tablero de control (Gestión) o Dashboard con módulos planteados en la maquetación del FrontEnd. Conexión con backend para recuperar los datos de los productos/servicios y detalles de producto/servicios. Conexión con el backend para el registro e inicio de sesión. Agregar rutas protegidas a la navegación en base al usuario autenticado/autorizado."_
+
+Para esta etapa se crearan tareas generales para cada uno de los puntos y luego veremos si creamos subtareas para cada una.
+Por otra parte se crearan tareas de las inconsistencias y bugs encontrados  en el sitio.
+
+***
+
+## 06/05 - Review-Retrospective - Sprint 1 // Planning - Sprint 2 ##
 
 ***Apuntes Sprint 1 Review:***
 
