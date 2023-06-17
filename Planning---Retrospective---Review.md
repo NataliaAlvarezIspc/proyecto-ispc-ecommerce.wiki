@@ -1,4 +1,46 @@
-## Sprint 0 Review y Sprint 1 Planning 23/04 ##
+## 06-05 - Review-Retrospective - Sprint 1 // Planning - Sprint 2 ##
+
+***Apuntes Sprint 1 Review:***
+
+* Llegamos a realizar las tareas en un 97%. Solo quedaron pendientes tareas menores que tiene que ver con el estilo de la página.
+* La página tiene navegavilidad y es responsiva.
+* Tenemos el script de base de datos y los diagramas solicitados.
+* Cumplimos con los lineamientos dados para el Sprint 1.
+
+
+***Apuntes Sprint 1 Retrospective:***
+
+En un principio nos costó bastante encontrarle el ritmo a la forma de trabajo ya que algunos participantes veníamos trabajando de una determinada manera desde el año pasado y al sumarse nuevos participantes hubo que explicar la metodología, esto nos llevó un tiempo de adaptación.  Hacia el final del Sprint todo fue tomando forma. Las dudas que fueron surgiendo las fuimos despejando entre todos y se armó un buen equipo de trabajo. 
+También tuvimos problemas para acordar un horario de reunión semanal, no coincidían los horarios de todos. Luego pudimos implementar dos reuniones por semana. Además de la daily que completamos en la wiki cotidianamente
+Vimos que la comunicación es una parte escencial del trabajo en equipo para solucionar dificultades técnicas y de desarrollo.
+
+
+
+***Apuntes Planning Meeting - Sprint 2:***
+
+
+Estuvimos revisando los objetivos a cumplir para el Sprint 2, para el cual tenemos como fecha límite el 21/05:
+
+_**Aplicar en el frontend servicios a los componentes que lo requieran. Se sugiere con simulación consumir servicios mediante json(php), MVC en Django con conexión a base de datos(Django-Admin- CRUD).**_
+
+Para esta etapa crearemos tareas (issue) determinadas, a saber:
+* Crear servicio Ventas
+* Crear servicio Login
+* Crear servicio Compras
+* Crear servicio Carrito
+* Crear servicio Productos
+
+Cada tarea tendrá, a su vez, dos subtareas que serán: crear clase de servicios con sus metodos y usar clase de servicios en front.
+Además, Roberto hara un video explicativo
+
+* Forma de trabajo: cada uno se asignará las tareas que realizará para este sprint, las cuales estaran creadas y se encontraran en el backlog. Una vez terminada la tarea se las subirá a la rama correspondiente de dicha tarea y solicitará el pull request para ser mergeado al dev.  Es importante ir acomodando las issue en el tablero Kanban a medida que vayamos trabajando para tener una idea en que situación estamos.
+
+* A mediados de esta semana haremos una reunión sincrónica para evaluar la situación en la que nos encontramos y para ver si tenemos que hacer ajustes.
+
+
+***
+
+## 23/04 - Sprint 0 Review y Sprint 1 Planning ##
 
 Apuntes de la reunión: 
 
@@ -31,7 +73,7 @@ En cuanto a la parte de backend, para este sprint, ya la tenemos realizada aunqu
 
 ***
 
-## Sprint Planning 06/04 ##
+## 06/04 - Sprint Planning ##
 
 Hicimos un repaso de lo solicitado para el cuatrimestre y una evaluación para ver si lo hecho nos sirve para el nuevo proyecto. Decidimos que no era viable el proyecto anterior para los nuevos requerimientos. Haremos todo de cero.
 
