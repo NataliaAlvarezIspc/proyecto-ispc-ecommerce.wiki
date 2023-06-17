@@ -18,7 +18,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema de información web e-commerce que permitirá al usuario (administrador, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) tener conocimiento de cuales son los pedidos, acceder al historial de ventas, dar de alta productos y poner en oferta ciertos productos por determinado tiempo. A su vez permitirá al usuario (cliente, ver [Definiciones, acrónimos y abreviaturas](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/wiki/IEEE830#15-definiciones-acrónimos-y-abreviaturas)) registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido y elegir la forma de pago.
 
 ## 1.2 Alcance
-Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el cliente como así también información técnica sobre el proceso de desarrollo en sí.
+Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así también información técnica sobre el proceso de desarrollo en sí.
 
 El sistema  permitirá al usuario administrador crear ofertas especiales, así como realizar altas, bajas y modificaciones en la base de datos. También permitirá que el administrador obtenga el historial de ventas. 
 
