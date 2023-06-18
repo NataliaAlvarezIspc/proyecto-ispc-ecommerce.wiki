@@ -7,6 +7,8 @@
 
 **Sprint 2:** Claudia Bottero y Karina Acevedo.
 
+**Sprint 4:** Sin participación de Brian Almada.
+
 -------------
 
 ### Forma de Trabajo:
