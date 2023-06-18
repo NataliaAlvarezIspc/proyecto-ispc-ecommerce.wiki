@@ -1,3 +1,43 @@
+## 17/06 - Review-Retrospective - Sprint 4 ##
+
+**_Apuntes Sprint 4 Review:_**
+
+[Enlace a Video Demo Sprint 4](https://www.youtube.com/watch?v=nAKpPReAxBE)
+
+
+_**Apuntes Sprint 4 Retrospective:**_
+
+***
+
+## 01/06 - Review-Retrospective - Sprint 3 // Planning - Sprint 4 ##
+
+**_Apuntes Sprint 3 Review:_**
+
+Cumplimos con lo solicitado para este sprint. Le agregamos funcionalidad al sitio e incluso implementamos token de validación con JWT y rutas protegidas a la navegación en base al usuario autenticado/autorizado. O sea que pudimos implementar, también, los requerimientos opcionales.
+
+[Enlace a Video Demo Sprint 3](https://www.youtube.com/watch?v=t3DCGW4qhqg) 
+
+
+_**Apuntes Sprint 3 Retrospective:**_
+
+Nos vamos acomodando mejor a la cuanto a la forma de trabajo. Pudimos ir solucionando inconvenientes que se fueron presentando. Abrimos un poco más la forma de comunicación
+En cuanto a los tiempos para los encuentros, pudimos acomodarnos un bien y con más frecuencia cuando fue necesario. Continuamos con la implementación de la daily en  la sección de discusiones.
+
+
+_**Apuntes Planning Meeting (Sprint 4):**_
+
+Leímos lo solicitado para el próximo sprint: 
+**"Funcionalidades completas (front + back integrado)**
+**Tablero de control para usuarios: Mostrar catálogo (mínimo 3 productos o servicios o suscripción). Seleccionar para comprar. Simular Pago con API Mercado Pago o similar. Tablero de control administrador CRUD básico funcional de producto y cliente. Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. Actualizado todo el proyecto en GitHub como respaldo. Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.**
+**OPCIONAL: Sitio publicado en Servidor"**
+
+Para esta etapa crearemos tareas con sub-tareas para que se puedan dividir por partes, con indicaciones específicas de los pasos a seguir. Nos podremos asignar la tarea completa o algunas sub-tareas.
+
+Seguiremos, como siempre, volcando los avances diarios en la daily y con encuentros sincrónicos los sábados. Posiblemente, también nos juntaremos a mediados de semana para ir evaluando los avances.
+
+
+***
+
 ## 20/05 - Review-Retrospective - Sprint 2 // Planning - Sprint 3 ##
 
 **_Apuntes Sprint 2 Review:_**
