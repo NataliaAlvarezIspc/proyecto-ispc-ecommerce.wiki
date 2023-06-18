@@ -3,11 +3,17 @@
 **_Apuntes Sprint 4 Review:_**
 
 Cumplimos con los requerimientos solicitados para este último sprint. Hicimos algunas correcciones que creímos necesarias y eliminamos bugs que habían quedado del sprint anterior. 
+
 Como nuevas funcionalidades, en esta estapa, realizamos la conexión de todas las páginas con el backend. Todos los cambios realizados en la página quedan asentados en la base de datos, tanto del lado del cliente como del lado del administrador. 
+
 Es posible modificar los datos que el usuario cargó previamente. Se puede seleccionar uno o más producto del catálogo y que se vea reflejado en el carrito. A su vez, en el carrito se puede elegir forma de pago (efectivo o enbaldePago), además se pueden borrar los productos de a uno o vaciar el carrito, asimismo se pueden adicionar productos de los ya elegidos o volver al carrito para elegir otros productos.
+
 Diseñamos una api de pago con node.js (enbaldePago) que envía un comprobante de compra. Todas las compras realizadas por el cliente quedan reflejadas en su historial.
+
 Para la lupa se pudo implementar una búsqueda simple, debido al poco tiempo con el que contamos, que muestra un popup con los resultados de la misma.
+
 Por el lado del administrador se puede acceder al historial de ventas. También se pueden ver, crear, modificar y eliminar los artículos, los tipos de artículos, las ofertas y los usuarios.
+
 Utilizamos el sistema de recuperación de contraseña de django (passwordreset de restframework) para que a través de un token se pueda blanquear la contraseña. También implementamos, a través de sendmail de django, el envío del formulario de contacto, para esto hay que asentar, previamente, en settings.py un mail y una contraseña.
 
 Realizamos un [Video Demo Sprint 4](https://www.youtube.com/watch?v=nAKpPReAxBE) en donde mostramos las nuevas funcionalidades incorporadas.
@@ -16,8 +22,11 @@ Realizamos un [Video Demo Sprint 4](https://www.youtube.com/watch?v=nAKpPReAxBE)
 _**Apuntes Sprint 4 Retrospective:**_
 
 Empezamos el cuatrimestre con 5 participantes, luego se sumaron tres participantes más para llegar al número solicitado de 8. Terminamos el trabajo siendo 3 participantes.
+
 Vimos que contamos con poco tiempo para abarcar temas muy extensos y con poco contenido teórico por parte del Instituto. Fue mas pesado, en cuanto a lo que hubo que hacer, con respecto al cuatrimestre anterior. Creemos que esto provocó la deserción de tantos participantes.
+
 Desde un principio dijimos que ibamos a terminar el proyecto como fuera y así lo hicimos. Tuvimos algunos tropiezos en el camino que fuimos superando.
+
 Como conclusión podemos decir que pudimos, finalmente, acomodarnos al flujo de trabajo.Nos fuimos entendiendo mejor en el transcurso del cuatrimestre. Y que hicimos un buen trabajo, dado que cumplimos con los requerimientos solicitados y estamos satisfechos con lo realizado.
 
 
