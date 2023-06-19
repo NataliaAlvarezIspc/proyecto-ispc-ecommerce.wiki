@@ -3,7 +3,7 @@
 
 ### **Diagrama de casos de uso general**
 
-![image](https://user-images.githubusercontent.com/106571110/233187775-c4727bde-a237-4e9d-a225-6a818b606ecd.png)
+![diagrama-de-casos-de-uso-general](https://github.com/NataliaAlvarezIspc/proyecto-ispc-ecommerce/assets/106571110/92e1fae0-d98e-4fde-874e-8e884001591e)
 
 ### **Diagrama de casos de uso para ABM de productos**
 
